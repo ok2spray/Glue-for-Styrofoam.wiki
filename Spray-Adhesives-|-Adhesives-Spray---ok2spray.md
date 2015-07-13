@@ -1,0 +1,1 @@
+[Spray Adhesives](http://www.ok2spray.com/wt-hs13.php) was specifically designed to provide permanent bonding of materials for a variety of applications, High solids web spray for extended coverage,High peel strength.
